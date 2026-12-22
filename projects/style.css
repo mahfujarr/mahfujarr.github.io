@@ -159,7 +159,7 @@ html::-webkit-scrollbar-thumb {
   object-fit: cover;
 }
 .work .box-container .box .content {
-  height: 100%;
+  height: 75%;
   width: 100%;
   position: absolute;
   top: calc(100% - 4.5rem);
@@ -188,8 +188,9 @@ html::-webkit-scrollbar-thumb {
   color: #101816;
   margin: 0;
 }
-.work .box-container .box:hover .content {
-  top: 0;
+.work .box-container .box:hover .content,
+.work .box-container .box:focus-within .content {
+  top: 25%;
   cursor: default;
 }
 .work .desc {
@@ -197,9 +198,9 @@ html::-webkit-scrollbar-thumb {
   margin: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: safe space-between;
   flex: 1;
-  overflow: hidden;
+  overflow-y: auto;
 }
 .work .desc p {
   font-size: 1.4rem;
@@ -280,6 +281,16 @@ html[data-theme="dark"] .project-tech .tech-badge {
   }
   .work .box-container .grid-item .box {
     width: 100% !important;
+  }
+  .work .desc {
+    padding: .8rem 1rem;
+  }
+  .work .project-tech {
+    gap: .4rem;
+    margin: .5rem 0;
+  }
+  .work .desc .btns {
+    padding-top: .4rem;
   }
 }
 /* back to home button */

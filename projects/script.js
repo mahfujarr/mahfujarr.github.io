@@ -94,17 +94,19 @@ function showProjects(projects) {
     projectsHTML += `
         <div class="grid-item ${project.category}" data-category="${project.category}">
         <div class="box tilt">
-      <img draggable="false" src="/assets/images/projects/${project.image}.png" alt="${project.name} project preview" loading="lazy" decoding="async" />
+      <img draggable="false" src="${project.imagePath || `/assets/images/projects/${project.image}.png`}" alt="${project.name} project preview" loading="lazy" decoding="async" />
       <div class="content">
         <div class="tag">
         <h3>${project.name}</h3>
         </div>
         <div class="desc">
-          <p>${project.desc}</p>
+          <p>${project.desc.length > 80
+                  ? project.desc.slice(0, 80).replace(/\s+\S*$/, "") + "&hellip;"
+                  : project.desc}</p>
           ${techBadges}
           <div class="btns">
             <a href="${viewLink}" class="btn view-btn ${viewClass}" ${viewTarget}><i class="fas fa-eye"></i> View</a>
-            <a href="${project.links.code}" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
+            ${project.links.code ? `<a href="${project.links.code}" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>` : ""}
           </div>
         </div>
       </div>

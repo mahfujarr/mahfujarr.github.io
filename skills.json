@@ -20,6 +20,10 @@
     "icon": "assets/images/skills/linux.svg"
   },
   {
+    "name": "Self-hosting",
+    "icon": "assets/images/skills/self-hosting.svg"
+  },
+  {
     "name": "GitHub Actions",
     "icon": "assets/images/skills/githubactions.svg"
   },

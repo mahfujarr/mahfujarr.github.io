@@ -11,6 +11,24 @@
     }
   },
   {
+    "name": "Self-hosted Linux Homeserver",
+    "desc": "I run Debian on a repurposed Redmi 10C and maintain services for file sharing, DNS filtering, and music streaming. I monitor service health and resource usage through a live dashboard.",
+    "imagePath": "/assets/images/projects/homeserver.jpg",
+    "category": "infrastructure",
+    "tech": [
+      "Linux",
+      "Nextcloud",
+      "Apache",
+      "MariaDB",
+      "Redis",
+      "Cloudflare Tunnel"
+    ],
+    "links": {
+      "view": "https://cloud.mahfujarr.xyz",
+      "code": "https://github.com/mahfujarr/android-homeserver"
+    }
+  },
+  {
     "name": "PatchPile",
     "desc": "A release mirror for automatically patched APKs of YouTube, YT Music, Google Photos, and Instagram.",
     "image": "patchpile",
