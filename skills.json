@@ -1,15 +1,35 @@
 [
   {
-    "name": "C",
-    "icon": "assets/images/skills/C.png"
+    "name": "PHP",
+    "icon": "assets/images/skills/PHP.png"
   },
   {
-    "name": "C++",
-    "icon": "assets/images/skills/C++.png"
+    "name": "MySQL",
+    "icon": "assets/images/skills/MySQL.png"
   },
   {
     "name": "Python",
     "icon": "assets/images/skills/Python.png"
+  },
+  {
+    "name": "Django",
+    "icon": "assets/images/skills/Django.png"
+  },
+  {
+    "name": "Linux",
+    "icon": "assets/images/skills/linux.svg"
+  },
+  {
+    "name": "GitHub Actions",
+    "icon": "assets/images/skills/githubactions.svg"
+  },
+  {
+    "name": "Shell scripting",
+    "icon": "assets/images/skills/bash.svg"
+  },
+  {
+    "name": "Git",
+    "icon": "assets/images/skills/Git.png"
   },
   {
     "name": "JavaScript",
@@ -28,31 +48,15 @@
     "icon": "assets/images/skills/Bootstrap.png"
   },
   {
-    "name": "Django",
-    "icon": "assets/images/skills/Django.png"
-  },
-  {
-    "name": "PHP",
-    "icon": "assets/images/skills/PHP.png"
-  },
-  {
-    "name": "MySQL",
-    "icon": "assets/images/skills/MySQL.png"
-  },
-  {
     "name": "SQLite",
     "icon": "assets/images/skills/SQLite.png"
   },
   {
-    "name": "Git",
-    "icon": "assets/images/skills/Git.png"
+    "name": "C",
+    "icon": "assets/images/skills/C.png"
   },
   {
-    "name": "GitHub",
-    "icon": "assets/images/skills/GitHub.png"
-  },
-  {
-    "name": "VS Code",
-    "icon": "assets/images/skills/VS_Code.png"
+    "name": "C++",
+    "icon": "assets/images/skills/C++.png"
   }
 ]

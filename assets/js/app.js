@@ -27,9 +27,9 @@ function initHeroParticles() {
 
   const isDark = document.documentElement.getAttribute("data-theme") === "dark";
   const particleColors = isDark
-    ? ["#7aa2ff", "#60a5fa", "#34d399"]
-    : ["#2506ad", "#011aff", "#10b981"];
-  const lineColor = isDark ? "#7aa2ff" : "#2506ad";
+    ? ["#6ee7b7", "#a1efce", "#6ee7b7"]
+    : ["#047857", "#047857", "#55cda2"];
+  const lineColor = isDark ? "#6ee7b7" : "#047857";
   const lineOpacity = isDark ? 0.35 : 0.4;
 
   particlesJS("particles-js", {

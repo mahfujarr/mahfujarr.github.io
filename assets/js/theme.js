@@ -1,7 +1,7 @@
 function updateMetaThemeColor(theme) {
   const metaThemeColor = document.querySelector('meta[name="theme-color"]');
   if (metaThemeColor) {
-    metaThemeColor.setAttribute("content", theme === "dark" ? "#08111f" : "#ffffff");
+    metaThemeColor.setAttribute("content", theme === "dark" ? "#101816" : "#f3f7f4");
   }
 }
 

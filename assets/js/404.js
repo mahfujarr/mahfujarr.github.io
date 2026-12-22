@@ -67,9 +67,9 @@ function initParticles() {
 
   const isDark = document.documentElement.getAttribute("data-theme") === "dark";
   const particleColors = isDark
-    ? ["#7aa2ff", "#a855f7", "#38bdf8", "#34d399"]
-    : ["#2506ad", "#011aff", "#10b981", "#420177"];
-  const lineColor = isDark ? "#7aa2ff" : "#2506ad";
+    ? ["#6ee7b7", "#86d6b3", "#55cda2", "#6ee7b7"]
+    : ["#047857", "#047857", "#55cda2", "#065f46"];
+  const lineColor = isDark ? "#6ee7b7" : "#047857";
   const lineOpacity = isDark ? 0.3 : 0.24;
 
   particlesJS("particles-js", {
