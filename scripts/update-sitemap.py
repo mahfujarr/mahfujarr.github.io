@@ -17,6 +17,7 @@ PAGES = [
     ("/", "index.html"),
     ("/experience/", "experience/index.html"),
     ("/projects/", "projects/index.html"),
+    ("/blog/", None),
 ]
 
 
@@ -45,8 +46,9 @@ def build_sitemap() -> str:
         url = ET.SubElement(urlset, "url")
         loc = ET.SubElement(url, "loc")
         loc.text = f"{SITE_URL}{route}"
-        lastmod = ET.SubElement(url, "lastmod")
-        lastmod.text = get_last_modified(source_path)
+        if source_path is not None:
+            lastmod = ET.SubElement(url, "lastmod")
+            lastmod.text = get_last_modified(source_path)
 
     ET.indent(urlset, space="  ")
     xml_body = ET.tostring(urlset, encoding="unicode")
